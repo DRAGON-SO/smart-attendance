@@ -1,0 +1,63 @@
+name: smart_attendance
+description: Bilingual AI face-recognition student attendance app with live camera, video scanning, PDF import/export, and offline storage.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.2
+
+  # Local offline persistence
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.0
+
+  # Camera, gallery, video, files & permissions
+  camera: ^0.11.0+2
+  image_picker: ^1.1.2
+  file_picker: ^10.0.0
+  permission_handler: ^11.4.0
+
+  # On-device AI Face Detection & Recognition
+  google_mlkit_face_detection: ^0.13.1
+  tflite_flutter: ^0.12.1
+  image: 4.5.4
+
+  # PDF generation, preview, print, text extraction & sharing
+  pdf: ^3.11.2
+  printing: ^5.14.2
+  syncfusion_flutter_pdf: ^29.1.38
+  share_plus: ^10.1.4
+
+  # Utilities
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/models/mobilefacenet.tflite
+    - assets/fonts/Cairo-Regular.ttf
+    - assets/fonts/Cairo-Bold.ttf
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
